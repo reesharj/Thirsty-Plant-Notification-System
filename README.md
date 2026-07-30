@@ -2,30 +2,30 @@
 
 ## Overview
 
-The Thirsty Plant Notification System is an IoT-based smart plant monitoring system developed using the STM32F446RE and ESP32 microcontrollers. The system continuously monitors soil moisture levels, classifies the soil condition into three states (Ideal, Warning, and Critical), provides local visual and audio alerts, and sends the monitoring status to the ESP32 through UART for cloud-based monitoring.
+The Thirsty Plant Notification System is an IoT-based smart plant monitoring system developed as part of the **Embedded System Design** course assignment at **Universiti Teknikal Malaysia Melaka (UTeM)**. Using an STM32F446RE and ESP32, the system monitors soil moisture in real time, classifies the soil condition into **Ideal**, **Warning**, and **Critical** levels, provides local alerts through an RGB LED and buzzer, and supports cloud-based monitoring.
 
 ## Features
 
-- Real-time soil moisture monitoring
-- Three moisture levels: Ideal, Warning, and Critical
-- RGB LED status indication
-- Buzzer notification for warning and critical conditions
-- UART communication between STM32 and ESP32
-- Ready for IoT dashboard integration
+* Real-time soil moisture monitoring
+* Three moisture levels: Ideal, Warning, and Critical
+* RGB LED status indication
+* Buzzer alerts
+* UART communication between STM32 and ESP32
+* Ready for IoT dashboard integration
 
 ## Hardware
 
-- STM32F446RE Nucleo Board
-- ESP32
-- Capacitive Soil Moisture Sensor
-- RGB LED
-- Buzzer
+* STM32F446RE Nucleo Board
+* ESP32
+* Capacitive Soil Moisture Sensor
+* RGB LED
+* Buzzer
 
 ## Software
 
-- STM32CubeIDE
-- STM32 HAL Library
-- Arduino IDE (ESP32)
+* STM32CubeIDE
+* STM32 HAL Library
+* Arduino IDE (ESP32)
 
 ## Repository Structure
 
@@ -34,18 +34,37 @@ code/
 ├── STM32_Moisture_Monitoring.c
 
 hardware/
-├── CIRCUIT DIAGRAM.png
-├── SCHEMATIC DIAGRAM.png
-└── OPERATIONAL FLOWCHART.png
+├── Circuit_Diagram.png
+├── Schematic_Diagram.png
+└── Operational_Flowchart.png
+
+README.md
 ```
 
-## Hardware Design
+## Hardware Documentation
 
-The hardware folder contains the system circuit diagram, schematic diagram, and operational flowchart used during the project development.
+The **hardware** folder contains the circuit diagram, schematic diagram, and operational flowchart used during the project development.
 
 ## Future Improvements
 
-- Add automatic irrigation control
-- Cloud-based data logging
-- Mobile notifications
-- Historical soil moisture analysis
+* Automatic irrigation control
+* Cloud-based data logging
+* Mobile notifications
+* Historical soil moisture analysis
+
+## Skills Demonstrated
+
+* Embedded Systems
+* STM32
+* ESP32
+* Internet of Things (IoT)
+* Sensor Interfacing
+* UART Communication
+
+## Author
+
+**Reeshaleni D/O Balakrishenan**
+
+Embedded System Design Course Assignment
+
+Universiti Teknikal Malaysia Melaka (UTeM)
