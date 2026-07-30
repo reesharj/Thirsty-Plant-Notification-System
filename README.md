@@ -67,4 +67,6 @@ The **hardware** folder contains the circuit diagram, schematic diagram, and ope
 
 Embedded System Design Course Assignment
 
+Bachelor of Computer Engineering with Honours (BERR)
+
 Universiti Teknikal Malaysia Melaka (UTeM)
